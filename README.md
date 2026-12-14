@@ -16,4 +16,4 @@ This project is a prototype, it prioritizes code fluency for begginers to better
 
 # Other related projects
 
-I am currently working on my first port of this project (RustSGL) into Rust with SIMD instructions! Checkout the project through this link: https://github.com/mrjacksonsapien/RustSGL
+[RustSGL](https://github.com/mrjacksonsapien/RustSGL) is my first port of this project, written in Rust. It keeps the same interface, renders much faster using SIMD instructions and multiple threads, and already adds lighting and textures. Color blending is planned next. It is still a work in progress.
